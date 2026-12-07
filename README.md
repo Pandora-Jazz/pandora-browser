@@ -4,9 +4,13 @@ Give a native Codex CLI session a real browser on an Ubuntu 24.04 x86-64 VPS. Th
 
 ## Install and try it
 
+Pandora Browser is in pre-release. Isolated QA and persistent session recovery were exercised on Ubuntu 24.04. The noVNC page timed out in one container run. A separate viewer WebSocket test verified keyboard and mouse input, handback, and persistence after restart.
+
 Use an ordinary Linux user. Install the Chromium system libraries with the VPS package manager. The persistent mode also uses a running systemd user manager and Ubuntu's `xvfb`, `xauth`, `x11vnc`, `novnc`, `websockify`, `libx11-6` and `libxss1` packages. Install [Codex CLI](https://learn.chatgpt.com/docs/extend/mcp?surface=cli) and sign in through its normal flow.
 
 ```bash
+git clone https://github.com/Pandora-Jazz/pandora-browser.git
+cd pandora-browser
 ./install.sh
 ~/.local/bin/pandora-browser doctor
 cd examples/fixture
@@ -89,3 +93,7 @@ Use `./install.sh` from the newer source tree. The stable launcher selects the a
 Evidence is private state. `pandora-browser cleanup` reaps eligible inactive evidence after seven days and preserves task directories marked `.keep`. Keep artifacts containing project or login data under the same access controls as the original application. Run the fixture acceptance with a new evidence directory to obtain shareable synthetic artifacts.
 
 This candidate targets one trusted operator on a Linux VPS. Slots and pauses coordinate cooperating clients. All local accounts with access to the VPS loopback interfaces must be trusted. [Security and distribution status](SECURITY.md)
+
+## License
+
+Pandora Browser is distributed under the [MIT License](LICENSE). Upstream dependencies retain their own licenses. [Contribution guide](CONTRIBUTING.md) · [Security policy](SECURITY.md)
