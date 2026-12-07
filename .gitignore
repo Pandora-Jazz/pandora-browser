@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+node_modules/
+.build/
+playwright-report/
+test-results/
+/examples/fixture/.codex/config.toml
+/examples/fixture/.agents/skills/pandora-browser/
+/examples/fixture/.acceptance/

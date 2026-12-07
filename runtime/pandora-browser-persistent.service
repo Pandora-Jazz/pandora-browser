@@ -1,0 +1,11 @@
+[Unit]
+Description=Pandora Browser dedicated Chromium session
+
+[Service]
+Type=notify
+NotifyAccess=main
+ExecStart=@LAUNCHER@ session _serve
+UMask=0077
+KillMode=mixed
+TimeoutStartSec=90
+TimeoutStopSec=40

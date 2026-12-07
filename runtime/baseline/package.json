@@ -1,0 +1,1 @@
+{"name":"pandora-browser-tools","version":"2026.9.6","private":true,"dependencies":{"@playwright/cli":"0.1.19","@playwright/mcp":"0.0.80"}}

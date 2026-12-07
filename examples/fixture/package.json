@@ -1,0 +1,7 @@
+{
+  "name": "pandora-browser-fixture",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "test": "playwright test" },
+  "devDependencies": { "@playwright/test": "1.66.0-alpha-2026-11-18" }
+}
